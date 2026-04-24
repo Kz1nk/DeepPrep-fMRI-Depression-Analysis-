@@ -1,0 +1,10 @@
+pip install bids-validator   # or use the Node.js version
+
+# Python-based quick check
+python3 -c "
+from bids import BIDSLayout
+layout = BIDSLayout('$WORK_DIR/bids_raw/ds002748/')
+print('Subjects:', layout.get_subjects())
+print('Sessions:', layout.get_sessions())
+print('Tasks:', layout.get_tasks())
+"

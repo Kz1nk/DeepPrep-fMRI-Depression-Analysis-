@@ -1,0 +1,21 @@
+# Check top-level BIDS structure
+tree $WORK_DIR/bids_raw/ds002748/ -L 2
+
+# Expected structure:
+# ds002748/
+# ├── dataset_description.json
+# ├── participants.tsv
+# ├── participants.json
+# ├── README
+# ├── sub-01/
+# │   ├── ses-01/
+# │   │   ├── anat/
+# │   │   │   └── sub-01_ses-01_T1w.nii.gz
+# │   │   └── func/
+# │   │       └── sub-01_ses-01_task-rest_bold.nii.gz
+# │   └── ses-02/
+# ├── sub-02/ ...
+# └── ...
+
+# Count subjects
+ls $WORK_DIR/bids_raw/ds002748/ | grep "^sub-" | wc -l

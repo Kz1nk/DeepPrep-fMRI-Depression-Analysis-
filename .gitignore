@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+analysis/
+predictions/
+*.joblib
+*.csv
+*.json
+!labels_template.csv
+ds002748_deepprep_out_surfaceonly/
+repo_publish/
+repo_publish_local/
